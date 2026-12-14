@@ -155,7 +155,17 @@ Requires a valid Passport token and verified email (`auth:api`, `verified`).
 * Docker 🐳
 * Git 🐙
 
-### 🛠️ Installation Steps
+### ⚡ Quick Setup
+
+```bash
+git clone https://github.com/itsasifme/laravel-passport-password-grant-api.git
+cd laravel-passport-password-grant-api
+./setup.sh
+```
+
+The script starts the local containers, waits for them, then runs the migrations and seeders, and sets up Passport with a password grant client. On Windows, run it from Git Bash.
+
+### 🛠️ Installation Steps (by hand)
 
 1. **Clone repository**
 
