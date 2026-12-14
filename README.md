@@ -4,7 +4,7 @@
 
 Laravel 12 REST API built with Passport password grant, with roles, Docker setup and PHPUnit tests.
 
-[![Tests](https://github.com/itsasifme/laravel-passport-password-grant-api/actions/workflows/phpunit.yml/badge.svg)](https://github.com/itsasifme/laravel-passport-password-grant-api/actions/workflows/phpunit.yml)
+[![Tests](https://github.com/itsasifme/laravel-passport-password-grant-api/actions/workflows/tests.yml/badge.svg)](https://github.com/itsasifme/laravel-passport-password-grant-api/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
@@ -43,10 +43,10 @@ The project follows modern standards (**PSR-12**, ✅), includes **100% test cov
 📦passport_password_grant_auth
  ┣ 📂.github
  ┃ ┗ 📂workflows
- ┃ ┃ ┣ 📜database-migration-check.yml
- ┃ ┃ ┣ 📜larastan.yml
- ┃ ┃ ┣ 📜php-cs-fixer.yml
- ┃ ┃ ┣ 📜phpunit.yml
+ ┃ ┃ ┣ 📜migrations.yml
+ ┃ ┃ ┣ 📜static-analysis.yml
+ ┃ ┃ ┣ 📜code-style.yml
+ ┃ ┃ ┣ 📜tests.yml
  ┣ 📂.vscode
  ┃ ┗ 📜launch.json
  ┣ 📂docker
