@@ -8,7 +8,7 @@
 # It also defines the application user and sets up the entrypoint script.
 FROM php:8.2.0-fpm AS base_php_fpm
 
-LABEL maintainer="Md. Asif Rahman"
+LABEL maintainer="Md Asif Rahman"
 
 # Arguments for user and UID, passed during build (e.g., from docker-compose.yml)
 ARG user
